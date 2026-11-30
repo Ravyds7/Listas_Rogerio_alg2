@@ -1,0 +1,7 @@
+
+---DADOS DE RECEBIMENTO DO CLIENTE 6767: ---
+
+Numero do documento do cliente:94549
+Valor a receber do cliente:6767.67
+Data de emissao:22/10/2007
+Data de vencimento:12/05/2012

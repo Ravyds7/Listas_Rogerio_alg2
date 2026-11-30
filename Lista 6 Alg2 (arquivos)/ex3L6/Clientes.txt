@@ -1,0 +1,28 @@
+
+---DADOS DO CLIENTE 1: ---
+
+Codigo do cliente 1: 6767
+Nome do cliente 1: Gabriel Kawabata
+Endereco do cliente 1: rua da mesa redonda
+Telefone do cliente 1: 99219405
+
+---DADOS DO CLIENTE 2: ---
+
+Codigo do cliente 2: 696969
+Nome do cliente 2: Matheus Bachiegga
+Endereco do cliente 2: rua do computador
+Telefone do cliente 2: 9932314
+
+---DADOS DO CLIENTE 3: ---
+
+Codigo do cliente 3: 33333
+Nome do cliente 3: humberto da silva
+Endereco do cliente 3: rua do copo
+Telefone do cliente 3: 944543
+
+---DADOS DO CLIENTE 4: ---
+
+Codigo do cliente 4: 6666
+Nome do cliente 4: ar condicionado
+Endereco do cliente 4: rua do paquimetro
+Telefone do cliente 4: 9023923
